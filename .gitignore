@@ -1,0 +1,3 @@
+# Não subir a chave de API acidentalmente
+# Se futuramente criar um .env, ele não vai para o GitHub
+.env
